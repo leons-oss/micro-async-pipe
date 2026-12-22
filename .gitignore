@@ -1,0 +1,6 @@
+# leons-oss local ignores (a92f26)
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+.turbo/
